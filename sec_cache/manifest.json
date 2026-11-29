@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-28T11:30:19+08:00",
+  "fetched_at": "2026-11-29T09:59:28+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-13",
-    "end": "2026-11-27",
+    "start": "2026-11-14",
+    "end": "2026-11-28",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,136 +14,136 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-13&enddt=2026-11-27",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 157 ms"
+      "detail": "HTTP 200, 60 KB in 109 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-13&enddt=2026-11-27&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 87 ms"
+      "detail": "HTTP 200, 60 KB in 84 ms"
     },
     {
       "name": "Earnings radar, page 3",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-13&enddt=2026-11-27&from=200",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=200",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 111 ms"
+      "detail": "HTTP 200, 60 KB in 101 ms"
     },
     {
       "name": "Earnings radar, page 4",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-13&enddt=2026-11-27&from=300",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=300",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 80 ms"
-    },
-    {
-      "name": "Earnings radar, page 5",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-13&enddt=2026-11-27&from=400",
-      "ok": true,
-      "detail": "HTTP 200, 16 KB in 87 ms"
+      "detail": "HTTP 200, 17 KB in 120 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 106 ms"
+      "detail": "HTTP 200, 148 KB in 143 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 51 ms"
+      "detail": "HTTP 200, 1 KB in 154 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 60 ms"
+      "detail": "HTTP 200, 361 KB in 149 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 93 ms"
+      "detail": "HTTP 200, 156 KB in 101 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 44 ms"
+      "detail": "HTTP 200, 1 KB in 99 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 52 ms"
+      "detail": "HTTP 200, 657 KB in 156 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 94 ms"
+      "detail": "HTTP 200, 153 KB in 83 ms"
     },
     {
-      "name": "EXPEDITORS INTERNATIONAL OF WASHINGTON INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526466274/index.json",
+      "name": "SMITH MIDLAND CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/924719/000165495426009852/index.json",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 55 ms"
+      "detail": "HTTP 200, 1 KB in 102 ms"
     },
     {
-      "name": "EXPEDITORS INTERNATIONAL OF WASHINGTON INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526466274/expd-ex99_1.htm",
+      "name": "SMITH MIDLAND CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/924719/000165495426009852/smid_ex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 61 ms"
+      "detail": "HTTP 200, 21 KB in 86 ms"
     },
     {
-      "name": "Aqua Metals, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926037175/index.json",
+      "name": "BEST BUY CO INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 55 ms"
+      "detail": "HTTP 200, 1 KB in 147 ms"
     },
     {
-      "name": "Aqua Metals, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926037175/ex_997852.htm",
+      "name": "BEST BUY CO INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/0000764478-26-000045-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 30 ms"
+      "detail": "HTTP 200, 10 KB in 76 ms"
+    },
+    {
+      "name": "BEST BUY CO INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-fy27q3xexx99.htm",
+      "ok": true,
+      "detail": "HTTP 200, 368 KB in 160 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 199 ms"
+      "detail": "HTTP 200, 3,175 KB in 101 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 154 ms"
+      "detail": "HTTP 200, 4,447 KB in 112 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 143 ms"
+      "detail": "HTTP 200, 2,745 KB in 131 ms"
     },
     {
-      "name": "EXPEDITORS INTERNATIONAL OF WASHINGTON INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000746515.json",
+      "name": "SMITH MIDLAND CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000924719.json",
       "ok": true,
-      "detail": "HTTP 200, 3,138 KB in 193 ms"
+      "detail": "HTTP 200, 2,179 KB in 253 ms"
     },
     {
-      "name": "Aqua Metals, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001621832.json",
+      "name": "BEST BUY CO INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764478.json",
       "ok": true,
-      "detail": "HTTP 200, 1,689 KB in 138 ms"
+      "detail": "HTTP 200, 3,958 KB in 105 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000746515.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000764478.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000924719.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001621832.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
@@ -152,14 +152,14 @@
     "efts.sec.gov_search-index_from100.json",
     "efts.sec.gov_search-index_from200.json",
     "efts.sec.gov_search-index_from300.json",
-    "efts.sec.gov_search-index_from400.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1621832_000143774926037175_ex_997852.htm",
-    "www.sec.gov_Archives_edgar_data_1621832_000143774926037175_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_746515_000119312526466274_expd-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_746515_000119312526466274_index.json"
+    "www.sec.gov_Archives_edgar_data_764478_000076447826000045_0000764478-26-000045-index.htm",
+    "www.sec.gov_Archives_edgar_data_764478_000076447826000045_bby-fy27q3xexx99.htm",
+    "www.sec.gov_Archives_edgar_data_764478_000076447826000045_index.json",
+    "www.sec.gov_Archives_edgar_data_924719_000165495426009852_index.json",
+    "www.sec.gov_Archives_edgar_data_924719_000165495426009852_smid_ex991.htm"
   ]
 }
