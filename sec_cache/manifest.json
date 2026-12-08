@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T15:05:09+08:00",
+  "fetched_at": "2026-12-08T15:16:17+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,121 +16,121 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-24&enddt=2026-12-08",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 146 ms"
+      "detail": "HTTP 200, 59 KB in 71 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-24&enddt=2026-12-08&from=100",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 26 ms"
+      "detail": "HTTP 200, 29 KB in 104 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 46 ms"
+      "detail": "HTTP 200, 148 KB in 88 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 158 ms"
+      "detail": "HTTP 200, 1 KB in 92 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 48 ms"
+      "detail": "HTTP 200, 361 KB in 65 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 24 ms"
+      "detail": "HTTP 200, 156 KB in 59 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 45 ms"
+      "detail": "HTTP 200, 1 KB in 39 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 41 ms"
+      "detail": "HTTP 200, 657 KB in 57 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 20 ms"
+      "detail": "HTTP 200, 153 KB in 48 ms"
     },
     {
       "name": "American Outdoor Brands, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 95 ms"
+      "detail": "HTTP 200, 1 KB in 65 ms"
     },
     {
       "name": "American Outdoor Brands, Inc. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 23 ms"
+      "detail": "HTTP 200, 10 KB in 73 ms"
     },
     {
       "name": "American Outdoor Brands, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/aout-20261202xexx991.htm",
       "ok": true,
-      "detail": "HTTP 200, 262 KB in 28 ms"
+      "detail": "HTTP 200, 262 KB in 46 ms"
     },
     {
       "name": "BUILD-A-BEAR WORKSHOP INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 21 ms"
+      "detail": "HTTP 200, 1 KB in 43 ms"
     },
     {
       "name": "BUILD-A-BEAR WORKSHOP INC filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/0001437749-26-038742-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 39 ms"
+      "detail": "HTTP 200, 10 KB in 79 ms"
     },
     {
       "name": "BUILD-A-BEAR WORKSHOP INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/ex_1053397.htm",
       "ok": true,
-      "detail": "HTTP 200, 419 KB in 34 ms"
+      "detail": "HTTP 200, 419 KB in 191 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 37 ms"
+      "detail": "HTTP 200, 3,175 KB in 58 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 29 ms"
+      "detail": "HTTP 200, 4,447 KB in 63 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 37 ms"
+      "detail": "HTTP 200, 2,745 KB in 53 ms"
     },
     {
       "name": "American Outdoor Brands, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001808997.json",
       "ok": true,
-      "detail": "HTTP 200, 1,154 KB in 21 ms"
+      "detail": "HTTP 200, 1,154 KB in 100 ms"
     },
     {
       "name": "BUILD-A-BEAR WORKSHOP INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001113809.json",
       "ok": true,
-      "detail": "HTTP 200, 2,593 KB in 306 ms"
+      "detail": "HTTP 200, 2,593 KB in 133 ms"
     }
   ],
   "files": [
