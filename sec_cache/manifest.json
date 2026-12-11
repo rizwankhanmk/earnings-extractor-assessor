@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-10T17:56:33+08:00",
+  "fetched_at": "2026-12-11T18:52:43+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-26",
-    "end": "2026-12-10",
+    "start": "2026-11-27",
+    "end": "2026-12-11",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,119 +14,119 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 107 ms"
+      "detail": "HTTP 200, 59 KB in 376 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11&from=100",
       "ok": true,
-      "detail": "HTTP 200, 35 KB in 32 ms"
+      "detail": "HTTP 200, 46 KB in 180 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 63 ms"
+      "detail": "HTTP 200, 148 KB in 318 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 213 ms"
+      "detail": "HTTP 200, 1 KB in 86 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 58 ms"
+      "detail": "HTTP 200, 361 KB in 36 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 41 ms"
+      "detail": "HTTP 200, 156 KB in 160 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 42 ms"
+      "detail": "HTTP 200, 1 KB in 20 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 50 ms"
+      "detail": "HTTP 200, 657 KB in 31 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 36 ms"
+      "detail": "HTTP 200, 153 KB in 159 ms"
     },
     {
-      "name": "MongoDB, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/index.json",
+      "name": "KORN FERRY filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 52 ms"
+      "detail": "HTTP 200, 1 KB in 168 ms"
     },
     {
-      "name": "MongoDB, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm",
+      "name": "KORN FERRY press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/kfy-20261031xex991q2fy27seq.htm",
       "ok": true,
-      "detail": "HTTP 200, 485 KB in 164 ms"
+      "detail": "HTTP 200, 295 KB in 28 ms"
     },
     {
-      "name": "OOMA INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/index.json",
+      "name": "Remix Therapeutics, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 37 ms"
+      "detail": "HTTP 200, 3 KB in 168 ms"
     },
     {
-      "name": "OOMA INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/ooma-ex99_1.htm",
+      "name": "Remix Therapeutics, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 881 KB in 86 ms"
+      "detail": "HTTP 200, 12 KB in 177 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 91 ms"
+      "detail": "HTTP 200, 3,175 KB in 179 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 78 ms"
+      "detail": "HTTP 200, 4,447 KB in 536 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 45 ms"
+      "detail": "HTTP 200, 2,745 KB in 169 ms"
     },
     {
-      "name": "MongoDB, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json",
+      "name": "KORN FERRY company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056679.json",
       "ok": true,
-      "detail": "HTTP 200, 2,066 KB in 125 ms"
+      "detail": "HTTP 200, 3,621 KB in 224 ms"
     },
     {
-      "name": "OOMA INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327688.json",
+      "name": "Remix Therapeutics, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 1,967 KB in 224 ms"
+      "detail": "HTTP 200, 920 KB in 275 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000056679.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001327688.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001441816.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001787297.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -134,11 +134,11 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1327688_000132768826000023_index.json",
-    "www.sec.gov_Archives_edgar_data_1327688_000132768826000023_ooma-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_1441816_000162828026076462_index.json",
-    "www.sec.gov_Archives_edgar_data_1441816_000162828026076462_mdb-103126xex991xrelease.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_1787297_000119312526482130_d191677dex991.htm",
+    "www.sec.gov_Archives_edgar_data_1787297_000119312526482130_index.json",
+    "www.sec.gov_Archives_edgar_data_56679_000005667926000042_index.json",
+    "www.sec.gov_Archives_edgar_data_56679_000005667926000042_kfy-20261031xex991q2fy27seq.htm"
   ]
 }
