@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:36:58+08:00",
+  "fetched_at": "2026-12-17T09:45:42+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,121 +16,121 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 116 ms"
+      "detail": "HTTP 200, 59 KB in 66 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 49 ms"
+      "detail": "HTTP 200, 49 KB in 57 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 287 ms"
+      "detail": "HTTP 200, 149 KB in 90 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 63 ms"
+      "detail": "HTTP 200, 1 KB in 33 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 52 ms"
+      "detail": "HTTP 200, 361 KB in 33 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 75 ms"
+      "detail": "HTTP 200, 156 KB in 73 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 49 ms"
+      "detail": "HTTP 200, 2 KB in 28 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 65 ms"
+      "detail": "HTTP 200, 657 KB in 178 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 39 ms"
+      "detail": "HTTP 200, 153 KB in 52 ms"
     },
     {
-      "name": "REX AMERICAN RESOURCES Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/744187/000093041326003619/index.json",
+      "name": "HOOKER FURNISHINGS Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 103 ms"
+      "detail": "HTTP 200, 1 KB in 70 ms"
     },
     {
-      "name": "REX AMERICAN RESOURCES Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/744187/000093041326003619/c118196_ex99.htm",
+      "name": "HOOKER FURNISHINGS Corp filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/0001171843-26-007985-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 88 KB in 130 ms"
+      "detail": "HTTP 200, 10 KB in 80 ms"
     },
     {
-      "name": "BUILD-A-BEAR WORKSHOP INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/index.json",
+      "name": "HOOKER FURNISHINGS Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/exh_991.htm",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 98 ms"
+      "detail": "HTTP 200, 298 KB in 42 ms"
     },
     {
-      "name": "BUILD-A-BEAR WORKSHOP INC filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/0001437749-26-038742-index.htm",
+      "name": "METHODE ELECTRONICS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000070/index.json",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 133 ms"
+      "detail": "HTTP 200, 1 KB in 126 ms"
     },
     {
-      "name": "BUILD-A-BEAR WORKSHOP INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/ex_1053397.htm",
+      "name": "METHODE ELECTRONICS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000070/mei-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 419 KB in 122 ms"
+      "detail": "HTTP 200, 919 KB in 213 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 240 ms"
+      "detail": "HTTP 200, 3,175 KB in 84 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 139 ms"
+      "detail": "HTTP 200, 4,447 KB in 157 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 193 ms"
+      "detail": "HTTP 200, 2,745 KB in 368 ms"
     },
     {
-      "name": "REX AMERICAN RESOURCES Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000744187.json",
+      "name": "HOOKER FURNISHINGS Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001077688.json",
       "ok": true,
-      "detail": "HTTP 200, 2,852 KB in 329 ms"
+      "detail": "HTTP 200, 3,227 KB in 183 ms"
     },
     {
-      "name": "BUILD-A-BEAR WORKSHOP INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001113809.json",
+      "name": "METHODE ELECTRONICS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000065270.json",
       "ok": true,
-      "detail": "HTTP 200, 2,638 KB in 48 ms"
+      "detail": "HTTP 200, 2,771 KB in 154 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000744187.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000065270.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001113809.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001077688.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
@@ -140,12 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1113809_000143774926038742_0001437749-26-038742-index.htm",
-    "www.sec.gov_Archives_edgar_data_1113809_000143774926038742_ex_1053397.htm",
-    "www.sec.gov_Archives_edgar_data_1113809_000143774926038742_index.json",
+    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_0001171843-26-007985-index.htm",
+    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_exh_991.htm",
+    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_744187_000093041326003619_c118196_ex99.htm",
-    "www.sec.gov_Archives_edgar_data_744187_000093041326003619_index.json"
+    "www.sec.gov_Archives_edgar_data_65270_000006527026000070_index.json",
+    "www.sec.gov_Archives_edgar_data_65270_000006527026000070_mei-ex99_1.htm"
   ]
 }
