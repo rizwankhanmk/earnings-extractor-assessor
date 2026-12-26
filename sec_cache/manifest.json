@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-25T09:45:10+08:00",
+  "fetched_at": "2026-12-26T09:05:35+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-10",
-    "end": "2026-12-24",
+    "start": "2026-12-11",
+    "end": "2026-12-25",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,125 +14,125 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-25",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 173 ms"
+      "detail": "HTTP 200, 61 KB in 213 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-25&from=100",
       "ok": true,
-      "detail": "HTTP 200, 22 KB in 796 ms"
+      "detail": "HTTP 200, 10 KB in 126 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 57 ms"
+      "detail": "HTTP 200, 148 KB in 153 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 84 ms"
+      "detail": "HTTP 200, 1 KB in 128 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 38 ms"
+      "detail": "HTTP 200, 361 KB in 50 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 64 ms"
+      "detail": "HTTP 200, 156 KB in 79 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 32 ms"
+      "detail": "HTTP 200, 2 KB in 61 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 109 ms"
+      "detail": "HTTP 200, 657 KB in 79 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 57 ms"
+      "detail": "HTTP 200, 153 KB in 70 ms"
     },
     {
-      "name": "NewtekOne, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/index.json",
+      "name": "Track Group, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 56 ms"
+      "detail": "HTTP 200, 1 KB in 200 ms"
     },
     {
-      "name": "NewtekOne, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+      "name": "Track Group, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 32 ms"
+      "detail": "HTTP 200, 10 KB in 97 ms"
     },
     {
-      "name": "NewtekOne, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
+      "name": "Track Group, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/ex_1061442.htm",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 30 ms"
+      "detail": "HTTP 200, 187 KB in 92 ms"
     },
     {
-      "name": "CITIUS ONCOLOGY, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/index.json",
+      "name": "IMMERSION CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 35 ms"
+      "detail": "HTTP 200, 1 KB in 45 ms"
     },
     {
-      "name": "CITIUS ONCOLOGY, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/ea031640401ex99-1.htm",
+      "name": "IMMERSION CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/immr-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 94 KB in 85 ms"
+      "detail": "HTTP 200, 591 KB in 63 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 92 ms"
+      "detail": "HTTP 200, 3,175 KB in 248 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 112 ms"
+      "detail": "HTTP 200, 4,447 KB in 122 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 147 ms"
+      "detail": "HTTP 200, 2,745 KB in 187 ms"
     },
     {
-      "name": "NewtekOne, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
+      "name": "Track Group, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045942.json",
       "ok": true,
-      "detail": "HTTP 200, 1,257 KB in 299 ms"
+      "detail": "HTTP 200, 2,895 KB in 276 ms"
     },
     {
-      "name": "CITIUS ONCOLOGY, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
+      "name": "IMMERSION CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058811.json",
       "ok": true,
-      "detail": "HTTP 200, 395 KB in 99 ms"
+      "detail": "HTTP 200, 2,937 KB in 179 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001045942.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001058811.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001587987.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001851484.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -140,12 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_0001628280-26-079107-index.htm",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_a4q26dividendannouncemen.htm",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_index.json",
+    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_0001437749-26-040554-index.htm",
+    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_ex_1061442.htm",
+    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_index.json",
+    "www.sec.gov_Archives_edgar_data_1058811_000119312526495297_immr-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_1058811_000119312526495297_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1851484_000121390026132617_ea031640401ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1851484_000121390026132617_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
   ]
 }
